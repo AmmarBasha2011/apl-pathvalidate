@@ -1,0 +1,20 @@
+{
+  "name": "pathvalidate",
+  "package": "pathvalidate",
+  "version": "1.0.0",
+  "title": "مكتبة pathvalidate — مكتبة pathvalidate للغة APL للغة APL",
+  "description": "مكتبة pathvalidate للغة APL. كلمات عربية للغة APL تلف حزمة pathvalidate.",
+  "entry": "pathvalidate_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pathvalidate"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pathvalidate"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pathvalidate"
+}
